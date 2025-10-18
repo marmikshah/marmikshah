@@ -4,79 +4,33 @@
    <img src=".images/header.png" alt="Header Image">
 </p>
 
----
-
 ## ✨ **About Me**
 > *"Technology is the canvas, and I am the artist!"*
 
-- 🔍 Currently exploring [Bevy Engine](https://bevyengine.org)!
-- 🎓 Graduated with an **M.Sc. in Information Technology** from **The Hong Kong University of Science and Technology**.  
+🎓 M.Sc. in Information Technology from HKUST with 7+ years building real-time AI systems  
+🚀 Deployed video analytics solutions across 200+ Edge Computers throughout Hong Kong  
+🎨 Passionate about Neural Style Transfer - the fascinating intersection of AI and artistic creativity  
+🎮 Currently exploring Bevy game engine and learning Shaders!  
+⚡ I enjoy leading teams, building scalable AI pipelines, and turning research into production systems.
 
----
+Recently I spend most of my free time on these technologies
+| **Languages**                                                                                 | **Tools**                                           | **Frameworks/Libraries**                                   | **Editors**                                  |
+| --------------------------------------------------------------------------------------------- | -------------------------------------------------- | ----------------------------------------------- | -------------------------------------------- |
+| <img src="https://skillicons.dev/icons?i=bash,python,rust,typescript" alt="Languages" />      | <img src="https://skillicons.dev/icons?i=docker,godot" alt="Tools" /> | <img src="https://skillicons.dev/icons?i=actix,bevy,nextjs,pytorch,supabase" alt="Frameworks" /> | <img src="https://skillicons.dev/icons?i=vscode,vim" alt="Editors" /> |
 
-## 💻 **Tech Stack**
-Here’s a snapshot of the technologies I enjoy working with:
 
-### 🌐 **Languages**
-<div>
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Bash_Logo_Colored.svg" width="40" height="40" alt="Bash"/>
-  </a>
-  <a href="https://cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40" alt="C"/>
-  </a>
-  <a href="https://isocpp.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++"/>
-  </a>
-  <a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" width="40" height="40" alt="Rust"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  </a>
-  <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" width="40" height="40" alt="Swift"/>
-  </a>
-  <a href="https://developer.nvidia.com/cuda-zone" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/sco/2/21/Nvidia_logo.svg" width="40" height="40" alt="CUDA"/>
-  </a>
-  <a href="https://developer.apple.com/documentation/objectivec" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/objectivec/objectivec-plain.svg" width="40" height="40" alt="Objective-C"/>
-  </a>
-</div>
+## 💬 **Let's Build Something Cool Together!**
 
-### 🛠️ **Tools and Frameworks**
-<div>
-  <a href="https://www.ansible.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" width="40" height="40" alt="Ansible"/> 
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/> 
-  </a>
-  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="Flask" width="40" height="40"/> 
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/> 
-  </a>
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="40" height="40" alt="OpenCV"/> 
-  </a>
-  <a href="https://redis.io" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="Redis" width="40" height="40"/> 
-  </a>
-  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" alt="VSCode"/>
-  </a>
-  <a href="https://www.vim.org/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vim/vim-original.svg" width="40" height="40" alt="Vim"/> 
-  </a>
-</div>
+Got an exciting project idea? Want to chat about AI, computer vision, or game development? Or maybe you just want to geek out about the latest tech trends? I'd love to hear from you!
 
----
+Whether it's:  
+🚀 Collaborating on open-source projects  
+🤝 Discussing potential partnerships  
+☕ Just having a friendly tech chat  
+💡 Brainstorming your next big idea  
 
-## 🌐 **Connect With Me**
-Let’s connect and collaborate!  
+**Drop me a line:**
+- 📧 [marmikshah@icloud.com](mailto:marmikshah@icloud.com)  
+- 💼 [LinkedIn - Let's connect!](https://www.linkedin.com/in/shahmarmik/)
 
-- 📧 Email: [marmikshah@icloud.com](mailto:marmikshah@icloud.com)  
-- 🔗 LinkedIn: [Marmik Shah](https://www.linkedin.com/in/shahmarmik/)
+*Always excited to meet fellow builders and innovators! 🎯*
